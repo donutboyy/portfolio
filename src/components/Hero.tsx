@@ -38,7 +38,7 @@ function Hero() {
               links={[
                 "https://www.linkedin.com/in/danieljlng/",
                 "https://github.com/donutboyy",
-                "mailto:dndanielng929@gmail.com",
+                "mailto:ngjl.daniel@gmail.com",
               ]}
               iconSize={36}
             />
